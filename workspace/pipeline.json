@@ -1,0 +1,11 @@
+{
+  "project": "todo-system",
+  "current_stage": "implementation",
+  "stages": ["requirements", "product", "tech", "implementation", "testing"],
+  "stage_status": {"requirements": "completed", "product": "completed", "tech": "completed", "implementation": "pending"},
+  "sessions": [
+    {"stage": "requirements", "started_at": "2026-03-05T06:49:00Z", "completed_at": "2026-03-05T06:52:00Z", "executor": "claude-code-cli", "model": "claude-opus-4-6", "status": "success", "quality_score": 9, "output_files": ["docs/specs/requirements.md"]},
+    {"stage": "product", "started_at": "2026-03-05T07:04:00Z", "completed_at": "2026-03-05T07:15:00Z", "executor": "claude-code-cli", "model": "claude-opus-4-6", "status": "success", "quality_score": 8.5, "output_files": ["docs/specs/product.md"]},
+    {"stage": "tech", "started_at": "2026-03-05T12:46:00Z", "completed_at": "2026-03-05T12:50:00Z", "executor": "aifd-subagent", "model": "claude-opus-4-6", "status": "success", "quality_score": 8.5, "output_files": ["docs/specs/tech.md"]}
+  ]
+}
